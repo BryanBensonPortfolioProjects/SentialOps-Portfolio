@@ -1,57 +1,44 @@
-# SentialOps Portfolio Case Study
+[← VeriResolve portfolio](../README.md)  /  Logistics case study
 
-## Scenario
+# Why are deliveries late?
 
-A logistics operation is experiencing recurring delivery delays, inconsistent exception handling, and poor visibility into why loads miss expected timelines. Information is spread across transportation records, carrier updates, inspection notes, route activity, delivery exceptions, and local spreadsheets.
+**Decision for the distribution manager** — Should we escalate a carrier issue or change how the warehouse hands off freight?
 
-## Business problem
+This is a fictional exercise I designed to demonstrate my approach. All figures are illustrative.
 
-Leadership can see that performance is slipping, but managers spend too much time collecting information before they can determine:
+## Start with the denominator
 
-- which delays are isolated versus systemic;
-- which carriers, routes, facilities, or processes are contributing most;
-- whether an issue is operational, compliance-related, asset-related, or procedural;
-- what evidence supports the conclusion; and
-- which corrective action should be prioritized first.
+Two shifts each reported 12 late deliveries last week. A dashboard showing only counts would give them equal priority.
 
-## SentialOps approach
+| Shift | Deliveries | Late | Late rate |
+| --- | ---: | ---: | ---: |
+| Day | 600 | 12 | 2% |
+| Evening | 150 | 12 | 8% |
 
-### 1. Consolidate operational context
-Relevant events and records are associated with the correct route, load, carrier, facility, asset, process, or shift.
+The evening shift has four times the late rate. I would start there and check whether route length, carrier mix or dispatch deadlines explain the difference before drawing conclusions about staff performance.
 
-### 2. Detect meaningful patterns
-The system looks for repeated exceptions, bottlenecks, abnormal trends, or recurring failure modes rather than treating every event as equally important.
+## Follow one shipment
 
-### 3. Build an evidence-backed finding
-A finding is tied to the records that support it so a manager can review the basis for the conclusion.
+| Event | Time |
+| --- | ---: |
+| Carrier checked in | 5:40 PM |
+| Scheduled departure | 6:00 PM |
+| Freight ready | 6:18 PM |
+| Truck departed | 6:25 PM |
 
-### 4. Evaluate operational impact
-The issue is prioritized using factors such as frequency, delay time, affected loads, compliance exposure, customer impact, or downstream operational cost.
+The carrier arrived on time. Freight became available 18 minutes after scheduled departure. That gives the supervisor a specific handoff to investigate. One shipment cannot establish why the other eleven were late.
 
-### 5. Open structured improvement work
-For recurring or material problems, the finding can move into root-cause analysis or a DMAIC workflow instead of becoming another untracked observation.
+## Make a decision the team can test
 
-### 6. Assign and verify corrective action
-Actions are assigned to responsible owners and tracked through completion and verification.
+I would ask the evening supervisor to compare freight readiness on late and on-time loads. If the pattern holds, pilot a readiness check 30 minutes before departure on comparable routes for two weeks.
 
-### 7. Standardize the improvement
-When the corrective action is validated, the applicable SOP or operating guidance can be updated through a controlled approval process.
+- **Owner** — Evening shift supervisor.
+- **Measure** — Late deliveries divided by all eligible deliveries, with counts shown alongside the rate.
+- **Target** — Reduce the evening rate from 8% to 5% or less without increasing overtime or mis-shipments.
+- **Review** — Check volume and route mix before adopting the change. Extend the pilot if the sample is too small to draw a conclusion.
 
-### 8. Give leadership a concise operating picture
-Executives see the highest-impact risks, trends, open actions, and items requiring attention rather than raw operational noise.
+## What I would tell leadership
 
-## Example outcome
+> Evening deliveries are the first place to investigate. We have one documented late handoff. I recommend a limited pilot if the remaining records support it. The cause is still under review, and no savings have been verified.
 
-Instead of reporting only that "on-time delivery declined," the intended output is closer to:
-
-> A repeated delay pattern is concentrated on a defined operating path, supported by specific exception and timing evidence. The likely process constraint has been identified, a corrective action owner assigned, and the issue is being tracked through verification before the SOP is changed.
-
-That is the core design goal of SentialOps: move from **data → evidence → finding → improvement → verified operational control**.
-
-## Skills demonstrated
-
-This case study demonstrates business-process analysis, logistics workflow design, AI-assisted decision support, evidence management, Lean Six Sigma integration, operational risk prioritization, corrective-action design, and executive reporting.
-
-## Confidentiality boundary
-
-This is a representative portfolio scenario. It does not contain customer data, proprietary company information, private source code, or production credentials.
+[See how I turn these decisions into product requirements →](ARCHITECTURE.md)

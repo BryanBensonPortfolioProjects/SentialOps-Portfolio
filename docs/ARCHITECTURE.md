@@ -1,54 +1,33 @@
-# SentialOps Architecture Overview
+[← VeriResolve portfolio](../README.md)  /  Product decisions
 
-This document shows the major functional layers of SentialOps without exposing private implementation details.
+# What I would accept before calling a feature ready
 
-```mermaid
-flowchart TD
-    A[Operational Sources] --> B[Ingestion / Connectors]
-    B --> C[Validation, Identity & Normalization]
-    C --> D[Operational Context Layer]
-    D --> E[Event & Evidence Layer]
-    E --> F[Issue / Finding Detection]
-    F --> G[Risk & Business Impact]
-    G --> H[Root Cause / DMAIC Workspace]
-    H --> I[Corrective Actions]
-    I --> J[SOP Control]
-    J --> K[Role-Based Dashboards]
-    K --> L[Executive Command Center]
+I use short business scenarios to explain what a user should be able to decide. These examples describe my acceptance criteria. They do not claim that a particular software release passed testing.
 
-    M[AI Assistance] --> F
-    M --> H
-    M --> J
-    N[Human Review / Approval] --> F
-    N --> H
-    N --> I
-    N --> J
-```
+## 1. Can the manager trust the conclusion?
 
-## Functional layers
+**Scenario** — An AI summary suggests a carrier caused a delay. The supervisor closes the investigation without confirming the cause.
 
-### 1. Operational sources
-Potential inputs include transportation records, warehouse activity, inspection data, IoT or asset telemetry, audit evidence, SOPs, delivery exceptions, labor data, and other operational records.
+**My decision** — The report must still describe the cause as unconfirmed. Closing the investigation only tells us the team has finished reviewing it.
 
-### 2. Validation and normalization
-Incoming information must be checked for issues such as malformed data, stale events, duplicates, unknown assets, missing context, or conflicting sources before it can be trusted downstream.
+## 2. Can leadership trust the savings?
 
-### 3. Operational context
-Raw data becomes useful only after it is tied to the right business context: asset, location, load, process, shift, carrier, route, event, risk, or operational objective.
+**Scenario** — A manager estimates that a change could save $2,000 per month. The first month’s actual costs are unavailable.
 
-### 4. Evidence and findings
-SentialOps is designed to keep findings tied to evidence. An AI-generated conclusion should not become an accepted operational fact simply because a model produced it.
+**My decision** — Keep the estimate visible as a forecast. Show actual savings as unknown. A measured result of zero dollars has a different meaning from a missing measurement.
 
-### 5. Improvement and corrective action
-Validated findings can feed root-cause analysis, Lean Six Sigma DMAIC work, risk treatment, corrective action, and controlled SOP updates.
+## 3. Can employees follow the approved procedure?
 
-### 6. Role-based visibility
-The same operating picture can be summarized differently for executives, regional leaders, managers, supervisors, analysts, assurance personnel, and frontline users.
+**Scenario** — A draft instruction leaves a required step unanswered. Another section applies only to facilities with refrigerated storage.
 
-## Governance principle
+**My decision** — Hold approval until the required step is complete. Allow a justified “not applicable” response where the optional section genuinely does not apply.
 
-The intended control model is **evidence first, human approval before material action, and auditable traceability throughout the workflow**.
+## 4. Can a supervisor act on the dashboard?
 
-## Public-repository boundary
+**Scenario** — A dashboard says five corrective actions are open. Selecting the number reveals five tasks associated with two investigations.
 
-This architecture is intentionally conceptual. The underlying private repository contains the implementation, tests, and configuration and is not published here.
+**My decision** — Label the count “Open tasks” and make the list match the number. Give managers a separate count if they need to track investigations.
+
+---
+
+[Read the logistics case study →](CASE_STUDY.md)
