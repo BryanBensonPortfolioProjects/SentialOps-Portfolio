@@ -1,44 +1,36 @@
-[← VeriResolve portfolio](../README.md)  /  Logistics case study
+[← Bryan W. Benson](../README.md) / Project case study
 
-# Why are deliveries late?
+# VeriResolve — Managing quality in an AI-assisted build
 
-**Decision for the distribution manager** — Should we escalate a carrier issue or change how the warehouse hands off freight?
+**My responsibility** was deciding what the product should do, directing AI-assisted implementation and evaluating whether the results met the requirements.
 
-This is a fictional exercise I designed to demonstrate my approach. All figures are illustrative.
+## A decision I made during the audit
 
-## Start with the denominator
+The audit flagged a risk that submitting the same financial entry twice could create duplicate records. I classified it as a critical defect. A duplicate could distort spending totals and undermine the reports managers use to make decisions.
 
-Two shifts each reported 12 late deliveries last week. A dashboard showing only counts would give them equal priority.
+I needed the team to preserve two legitimate purchases of the same amount while preventing a single purchase from being counted twice. That distinction shaped the acceptance criteria.
 
-| Shift | Deliveries | Late | Late rate |
-| --- | ---: | ---: | ---: |
-| Day | 600 | 12 | 2% |
-| Evening | 150 | 12 | 8% |
+| User action | Required outcome |
+| --- | --- |
+| Submit once and retry after a delay | One financial entry |
+| Submit the same entry twice in quick succession | One financial entry |
+| Record two distinct purchases for the same amount | Two financial entries |
 
-The evening shift has four times the late rate. I would start there and check whether route length, carrier mix or dispatch deadlines explain the difference before drawing conclusions about staff performance.
+I required independent retesting before accepting the repair. This decision documents my work setting priorities and defining acceptance criteria. The verification record below covers a separate development milestone and does not establish closure of this defect.
 
-## Follow one shipment
+## Verification record
 
-| Event | Time |
-| --- | ---: |
-| Carrier checked in | 5:40 PM |
-| Scheduled departure | 6:00 PM |
-| Freight ready | 6:18 PM |
-| Truck departed | 6:25 PM |
+GitHub Actions recorded successful results for all six workflows returned for a single enterprise-readiness revision in the private project.
 
-The carrier arrived on time. Freight became available 18 minutes after scheduled departure. That gives the supervisor a specific handoff to investigate. One shipment cannot establish why the other eleven were late.
+| Check | Recorded result |
+| --- | --- |
+| Continuous integration | Passed |
+| Database integration | Passed |
+| IoT integration | Passed |
+| Automated AI code review | Passed |
+| Employer demonstration audit | Passed |
+| Resource-constrained rehearsal | Passed |
 
-## Make a decision the team can test
+These results apply to that revision only. The underlying records are private. They do not establish production readiness, customer savings or completion of a seven-day, 2,000-user test.
 
-I would ask the evening supervisor to compare freight readiness on late and on-time loads. If the pattern holds, pilot a readiness check 30 minutes before departure on comparable routes for two weeks.
-
-- **Owner** — Evening shift supervisor.
-- **Measure** — Late deliveries divided by all eligible deliveries, with counts shown alongside the rate.
-- **Target** — Reduce the evening rate from 8% to 5% or less without increasing overtime or mis-shipments.
-- **Review** — Check volume and route mix before adopting the change. Extend the pilot if the sample is too small to draw a conclusion.
-
-## What I would tell leadership
-
-> Evening deliveries are the first place to investigate. We have one documented late handoff. I recommend a limited pilot if the remaining records support it. The cause is still under review, and no savings have been verified.
-
-[See how I turn these decisions into product requirements →](ARCHITECTURE.md)
+[Review my product acceptance criteria →](ARCHITECTURE.md)
