@@ -1,32 +1,30 @@
-# Bryan W. Benson
+# Bryan W. Benson | VeriResolve
 
-**AI Implementation · Workflow Automation · Operations Improvement**
+**AI Implementation · Enterprise Solutions · Workflow Automation**
 
-I led the development of **VeriResolve**, a quality management and continuous improvement platform. I brought more than 15 years of U.S. Army leadership and training experience to a problem I care about — how teams investigate recurring mistakes, change procedures and verify that the change worked.
+Independent product lead and AI-assisted builder of VeriResolve, an operational intelligence and continuous improvement platform for logistics, distribution and manufacturing. **In development.**
 
-[Read my project case study](docs/CASE_STUDY.md) · [Review my product decisions](docs/ARCHITECTURE.md)
+[Product showcase](docs/PRODUCT_SHOWCASE.md) · [Business case study and testing evidence](docs/CASE_STUDY.md) · [Product judgment and acceptance criteria](docs/ARCHITECTURE.md)
 
-## Featured project — VeriResolve
+## Business problem
+Recurring operational errors create rework, delays and avoidable costs. VeriResolve is designed to connect operational evidence to investigations, corrective actions, controlled procedures and effectiveness verification.
 
-**Independent project · Product lead and AI-assisted builder · In development**
+## My contribution
+I defined requirements, designed workflows, directed AI-assisted implementation using ChatGPT, Gemini and Claude Code, prioritized defects and established acceptance criteria. AI coding tools generated implementation code and tests; I directed product decisions and reviewed reported results.
 
-I defined the operational requirements and directed AI-assisted development using ChatGPT, Gemini and Claude Code. I used GitHub to review progress and check reported results. AI coding tools generated implementation code and tests. My role covered product direction, workflow design, defect prioritization and acceptance decisions.
+| Competency | Evidence of my work |
+|---|---|
+| AI implementation | Human review requirements and evidence standards |
+| Workflow automation | Linked findings, investigations, actions and procedures |
+| Quality assurance | Defect prioritization and independent retesting requirements |
+| Business analysis | Financial reporting rules and measurable acceptance criteria |
+| Enterprise governance | Requirements for organization-scoped access and controlled approvals |
 
-| Area | My work |
-| --- | --- |
-| AI implementation | Defined when an AI suggestion needs human review and what evidence is required to call a finding verified. |
-| Workflow automation | Connected investigations, corrective actions, procedure updates and follow-up checks in the product requirements. |
-| Quality assurance | Reviewed audit findings, assigned priorities and required independent retesting for critical repairs. |
-| Leadership reporting | Defined how the product should distinguish projected benefits from measured results. |
-
-## Project evidence
-
-Six automated workflows passed on one development revision, including integration testing, a demonstration audit and a resource-constrained rehearsal. [See what those checks establish](docs/CASE_STUDY.md#verification-record).
+## Verification snapshot
+**6 automated workflows passed** on a previously reviewed development revision, including integration tests, demonstration audit and resource-constrained rehearsal. See the [verification record](docs/CASE_STUDY.md#verification-record). This is not a claim of production readiness or completed endurance testing.
 
 ## Background
+Lean Six Sigma Yellow Belt; experience in team leadership, training and operations planning. Target roles: AI implementation, workflow automation, solutions consulting and product operations.
 
-- **U.S. Army** — 15+ years in team leadership, training and operations planning.
-- **Process improvement** — Lean Six Sigma Yellow Belt.
-- **Target roles** — AI implementation specialist, workflow automation specialist and business process analyst.
-
-This portfolio documents my own project. Source code and internal records remain private. The repository address retains the original SentialOps name.
+## Intellectual property
+This public repository contains documentation only. Proprietary source code, internal configurations and customer data remain private. Demonstration figures are synthetic. A public live demo is not yet confirmed.
