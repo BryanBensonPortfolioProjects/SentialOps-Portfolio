@@ -1,4 +1,6 @@
-![VeriResolve — Sential Solutions portfolio](docs/media/VeriResolve_Portfolio_Banner.png)
+[![VeriResolve — original scanner product concept](docs/media/VeriResolve_Scanner_Concept.jpg)](docs/media/VeriResolve_Scanner_Concept.jpg)
+
+*Original scanner product marketing concept from the December 23 portfolio. The $244,800 example uses hypothetical inputs; it is not an actual customer outcome or live website.*
 
 # Bryan W. Benson | VeriResolve
 
@@ -10,7 +12,7 @@ VeriResolve is an independent AI-assisted enterprise continuous improvement plat
 
 | Portfolio evidence | What you will see |
 |---|---|
-| **[64-second product walkthrough](docs/DEMO_WALKTHROUGH.md)** | A captioned video of seven original demo screenshots |
+| **[Visual product walkthrough — 43 annotated screenshots](docs/DEMO_WALKTHROUGH.md)** | Step-by-step Command Centers, data intake, investigations, Lean Six Sigma, corrective actions, governance, reporting and AI/IoT screens; no video required |
 | **[Executive overview](docs/EXECUTIVE_OVERVIEW.md)** | Business problem, intended capabilities, my contribution and current validation status |
 | [Screenshot gallery](docs/screenshots/README.md) | Seven HD development screenshots |
 | [System overview](docs/SYSTEM_OVERVIEW.md) | Conceptual workflow and verification boundaries |
@@ -18,9 +20,9 @@ VeriResolve is an independent AI-assisted enterprise continuous improvement plat
 | [Acceptance criteria](docs/ARCHITECTURE.md) | Quality and product judgment |
 | [Product showcase](docs/PRODUCT_SHOWCASE.md) | Capability summary |
 
-[![Executive dashboard preview](docs/screenshots/02_VeriResolve_Executive_Dashboard_HD.png)](docs/screenshots/README.md)
+[![Executive dashboard preview](docs/screenshots/02_VeriResolve_Executive_Dashboard_HD.png)](docs/DEMO_WALKTHROUGH.md)
 
-*Original synthetic-data demonstration captured December 22, 2026; see the full gallery for context.*
+*Original synthetic-data demonstration captured December 22, 2026; open the visual walkthrough for context.*
 
 ## Business problem
 Recurring operational errors create rework, delays and avoidable costs. VeriResolve is designed to connect operational evidence to investigations, corrective actions, controlled procedures and effectiveness verification.

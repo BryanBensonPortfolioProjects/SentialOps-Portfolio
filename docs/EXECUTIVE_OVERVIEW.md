@@ -1,6 +1,6 @@
 # VeriResolve | Executive overview
 
-[Portfolio home](../README.md) · [Screenshot gallery](screenshots/README.md) · [64-second walkthrough](DEMO_WALKTHROUGH.md)
+[Portfolio home](../README.md) · [Screenshot gallery](screenshots/README.md) · [Visual product walkthrough](DEMO_WALKTHROUGH.md)
 
 **Product:** VeriResolve — AI-assisted enterprise Lean Six Sigma and operational improvement platform  
 **Product lead:** Bryan W. Benson  
@@ -29,6 +29,6 @@ A previous development revision had six successful GitHub Actions workflows docu
 - [Original development screenshots](screenshots/README.md)
 - [Conceptual system and workflow overview](SYSTEM_OVERVIEW.md)
 - [Product judgment and acceptance criteria](ARCHITECTURE.md)
-- [64-second captioned screenshot walkthrough](DEMO_WALKTHROUGH.md)
+- [43-screen visual product walkthrough](DEMO_WALKTHROUGH.md)
 
 This project demonstrates a practical approach to applying AI, Lean Six Sigma and structured quality assurance to business operations.

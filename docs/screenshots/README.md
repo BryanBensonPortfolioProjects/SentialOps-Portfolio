@@ -1,5 +1,7 @@
 # VeriResolve — Screenshot gallery
 
+[See the full 43-screen annotated walkthrough](../DEMO_WALKTHROUGH.md) for all major workflow areas and next-step explanations.
+
 [Back to portfolio](../../README.md) · [Business case study](../CASE_STUDY.md) · [Product showcase](../PRODUCT_SHOWCASE.md)
 
 Seven employer-facing screenshots illustrating the AI-assisted product development and operational workflows I directed. Captured December 22, 2026, from an isolated December 19 demonstration build. The PNGs were enlarged and lightly sharpened without changing the depicted content. All records and figures are synthetic. VeriResolve is still in development; these images do not establish customer usage, production readiness, real savings, completed seven-day stress testing, or the status of the current unpushed code.
