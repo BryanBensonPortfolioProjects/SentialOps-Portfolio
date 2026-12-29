@@ -13,10 +13,7 @@ Independent AI-assisted product development for logistics, distribution and manu
 
 ## Conceptual workflow
 
-```mermaid
-flowchart LR
- A[Data intake] --> B[Findings] --> C[Evidence and investigation] --> D[Human review] --> E[Corrective action] --> F[Controlled procedures] --> G[Effectiveness review]
-```
+Data intake → Findings → Evidence and investigation → Human review → Corrective action → Controlled procedures → Effectiveness review
 
 This is a business workflow, not an implementation diagram. No source code, internal configurations or customer data are included. Live demo availability is not yet confirmed.
 

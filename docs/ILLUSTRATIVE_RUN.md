@@ -11,7 +11,7 @@
 - [Executive investigation report (PDF)](illustrative-run/Illustrative_Executive_Report.pdf)
 - [Proposed SOP draft (PDF)](illustrative-run/Illustrative_SOP_Draft.pdf)
 - [Fictional daily inspection data (CSV)](illustrative-run/daily-inspection-data.csv) · [Defect category check sheet (CSV)](illustrative-run/defect-categories.csv)
-- [Standalone example calculation and document-generation script](illustrative-run/build.py) — not proprietary product source. The charts, calculations and PDFs can be regenerated with Python, NumPy, Matplotlib, ReportLab and pypdf.
+- The charts and calculations were independently generated from the fictional CSV datasets. The source and document-generation scripts are private.
 
 ## 1. Define — project charter and SIPOC
 

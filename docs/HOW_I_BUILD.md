@@ -11,7 +11,7 @@ My role in these projects is product and workflow ownership: defining the proble
 | Understand the need | Define the user, problem, data and expected decision | Workplace monthly variance review; VeriResolve operational improvement workflow |
 | Specify the rules | Define valid inputs, edge cases, approvals and output | Strict dual-threshold variance review, duplicate-entry criteria, separation of estimates and verified financial results |
 | Build and troubleshoot with AI | Use Claude Code, ChatGPT and other AI tools to direct implementation and revise the approach | Documented Excel compatibility and VBA iteration; VeriResolve independent audit/repair process |
-| Verify the outcome | Request targeted tests and retain evidence of what passed or remains unresolved | Previous VeriResolve CI milestone; reproducible tests for the standalone public variance companion |
+| Verify the outcome | Request targeted tests and retain evidence of what passed or remains unresolved | Previous VeriResolve CI milestone; recorded calculation checks for the separately prepared variance companion |
 | Document and iterate | Record what the system does, how people use it and limitations | Anonymized workflow case study, acceptance criteria, original app output examples and SOP previews |
 
 ## Example A — a failed approach, then a design change
@@ -40,7 +40,7 @@ The same approach can support AI implementation and solutions work, internal wor
 
 - [43 archived application screens and explanations](DEMO_WALKTHROUGH.md)
 - [Original synthetic application output examples](OUTPUT_EXAMPLES.md)
-- [Standalone public variance companion and local calculation test results](FINANCIAL_VARIANCE.md)
-- [Separate fictional Lean Six Sigma case study and reproducible calculations](ILLUSTRATIVE_RUN.md)
+- [Fictional variance review examples and local calculation test results](FINANCIAL_VARIANCE.md)
+- [Separate fictional Lean Six Sigma case study and calculated outputs](ILLUSTRATIVE_RUN.md)
 
 The portfolio protects private source and client material, and differentiates local, earlier-revision evidence from current production readiness.

@@ -12,7 +12,7 @@ My background includes 15+ years of U.S. Army service, including operations lead
 |---|---|
 | **[How I build with AI](docs/HOW_I_BUILD.md)** | My role, development process, concrete acceptance criteria and documented troubleshooting examples |
 | **[Workplace financial variance automation](docs/FINANCIAL_VARIANCE.md)** | A real work-related automation project: requirements, import/recalculation, exception handling and documented version history, with client details removed |
-| **[Try the standalone variance review demo](docs/variance-demo/variance-demo.html)** | Download the self-contained HTML, open it locally and adjust data and thresholds. New AI-assisted portfolio companion, not the original Excel workbook. [13 passing calculation checks](docs/variance-demo/validation-results.txt) |
+| **[Variance review example and test evidence](docs/FINANCIAL_VARIANCE.md#sample-output-calculated-by-the-tested-logic)** | Fictional inputs and calculated review outcomes from a separate AI-assisted portfolio companion; [13 passing calculation checks](docs/variance-demo/validation-results.txt). Source is private. |
 | **[VeriResolve — executive overview](docs/EXECUTIVE_OVERVIEW.md)** | Independent AI-assisted Lean Six Sigma product, my contribution and validation status |
 | **[VeriResolve — visual walkthrough](docs/DEMO_WALKTHROUGH.md)** | 43 original development screenshots, explanatory steps and document previews |
 | [VeriResolve — real demo outputs](docs/OUTPUT_EXAMPLES.md) | Archived software-generated synthetic examples: Pareto, project charter, investigation report and SOP draft |
@@ -37,7 +37,7 @@ I used AI-assisted development to address a recurring reporting workflow in my c
 
 The original workbook, client information and internal business rules remain private. The new standalone portfolio example uses fictional data and thresholds to demonstrate the generic logic. Its calculation tests ran locally; its browser behavior and the original Windows Excel runtime were not independently revalidated for this portfolio.
 
-[Read the anonymized project case study and try the example](docs/FINANCIAL_VARIANCE.md).
+[Read the anonymized project case study and inspect the calculation examples](docs/FINANCIAL_VARIANCE.md).
 
 ## Project 2 — VeriResolve
 
@@ -65,4 +65,4 @@ Lean Six Sigma Yellow Belt, Google AI Essentials and Google Project Management c
 
 ## Intellectual property and evidence boundaries
 
-This public repository contains documentation, original synthetic application captures, a separately constructed sample-data casebook, and a new client-independent HTML/JavaScript demonstration with tests. Private project source code, original workplace workbooks, client details and internal configurations remain private. The standalone demo is newly AI-assisted portfolio work, not a historical proprietary deliverable. No client savings or production readiness are claimed.
+This public portfolio contains documentation, original synthetic application captures, a separately constructed sample-data casebook and summarized test evidence. No application source, companion source or test scripts are included in the current public branch. Original workplace workbooks, client details and internal configurations remain private. No client savings or production readiness are claimed.

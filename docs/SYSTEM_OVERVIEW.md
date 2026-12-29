@@ -4,22 +4,9 @@
 
 The diagram describes the **intended logical business flow**, not deployment topology or a claim that all features are production-ready. External connections, integration validation and stress testing are still pending.
 
-```mermaid
-flowchart TB
-  A["Operational records / synthetic data"] --> B["Data intake and validation"]
-  B --> C["Findings and workflow queues"]
-  C --> D["Investigation and evidence"]
-  D --> E["AI-assisted guidance (human review required)"]
-  E --> F["Corrective actions and controlled procedures"]
-  F --> G["Effectiveness review"]
-  G --> H["Reporting and executive visibility"]
-  H -. "Improvement feedback" .-> C
-  I["Organization-scoped access and audit trail"] -.-> B
-  I -.-> C
-  I -.-> F
-  J["Local automated tests and documented acceptance criteria"] -. "Verification" .-> D
-  J -. "Verification" .-> H
-```
+Operational records → Intake and validation → Findings → Investigation → Human review → Corrective actions and procedures → Effectiveness review → Executive reporting.
+
+Access controls, audit records and documented quality checks support this workflow.
 
 ## Design priorities
 

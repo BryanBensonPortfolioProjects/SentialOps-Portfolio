@@ -1,3 +1,4 @@
+Local calculation checks for the independent fictional variance companion (13 passed).
 PASS both thresholds exceeded
 PASS dollar threshold exactly met
 PASS percent threshold exactly met
@@ -11,4 +12,4 @@ PASS below dollar threshold despite percentage exceedance
 PASS zero-budget percentage remains null
 PASS invalid threshold
 PASS summary totals and flags (excluded subtotal not double-counted)
-Browser end-to-end run: not completed in this workspace because the Chromium executable was unavailable. The optional browser test is provided for a future environment with Playwright Chromium installed. No browser rendering, mobile or CSV download success is claimed.
+Browser end-to-end run: not completed in this workspace because the Chromium executable was unavailable. Browser test scripts are private. No browser rendering, mobile or CSV download success is claimed.
