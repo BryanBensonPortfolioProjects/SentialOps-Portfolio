@@ -1,12 +1,26 @@
+![VeriResolve — Sential Solutions portfolio](docs/media/VeriResolve_Portfolio_Banner.png)
+
 # Bryan W. Benson | VeriResolve
 
-**AI Implementation · Enterprise Solutions · Workflow Automation**
+**AI implementation · Lean Six Sigma · Workflow automation · Operations improvement**
 
-Independent product lead and AI-assisted builder of VeriResolve, an operational intelligence and continuous improvement platform for logistics, distribution and manufacturing. **In development.**
+VeriResolve is an independent AI-assisted enterprise continuous improvement platform for logistics, distribution and manufacturing. I lead its product requirements, workflow design, and AI-assisted implementation decisions. **Pre-pilot candidate; not production deployed.**
 
-**[View the VeriResolve screenshot gallery (7 HD images)](docs/screenshots/README.md)**
+## Explore the project
 
-[Product showcase](docs/PRODUCT_SHOWCASE.md) · [Business case study and testing evidence](docs/CASE_STUDY.md) · [Product judgment and acceptance criteria](docs/ARCHITECTURE.md)
+| Portfolio evidence | What you will see |
+|---|---|
+| **[64-second product walkthrough](docs/DEMO_WALKTHROUGH.md)** | A captioned video of seven original demo screenshots |
+| **[Executive overview](docs/EXECUTIVE_OVERVIEW.md)** | Business problem, intended capabilities, my contribution and current validation status |
+| [Screenshot gallery](docs/screenshots/README.md) | Seven HD development screenshots |
+| [System overview](docs/SYSTEM_OVERVIEW.md) | Conceptual workflow and verification boundaries |
+| [Business case study](docs/CASE_STUDY.md) | A documented product decision and prior verification evidence |
+| [Acceptance criteria](docs/ARCHITECTURE.md) | Quality and product judgment |
+| [Product showcase](docs/PRODUCT_SHOWCASE.md) | Capability summary |
+
+[![Executive dashboard preview](docs/screenshots/02_VeriResolve_Executive_Dashboard_HD.png)](docs/screenshots/README.md)
+
+*Original synthetic-data demonstration captured December 22, 2026; see the full gallery for context.*
 
 ## Business problem
 Recurring operational errors create rework, delays and avoidable costs. VeriResolve is designed to connect operational evidence to investigations, corrective actions, controlled procedures and effectiveness verification.
@@ -30,3 +44,4 @@ Lean Six Sigma Yellow Belt; experience in team leadership, training and operatio
 
 ## Intellectual property
 This public repository contains documentation and demonstration screenshots only. Proprietary source code, internal configurations and customer data remain private. Demonstration figures are synthetic. A public live demo is not yet confirmed.
+
