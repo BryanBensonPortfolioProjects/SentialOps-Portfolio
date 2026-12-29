@@ -4,6 +4,8 @@
 
 Independent product lead and AI-assisted builder of VeriResolve, an operational intelligence and continuous improvement platform for logistics, distribution and manufacturing. **In development.**
 
+**[View the VeriResolve screenshot gallery (7 HD images)](docs/screenshots/README.md)**
+
 [Product showcase](docs/PRODUCT_SHOWCASE.md) · [Business case study and testing evidence](docs/CASE_STUDY.md) · [Product judgment and acceptance criteria](docs/ARCHITECTURE.md)
 
 ## Business problem
@@ -27,4 +29,4 @@ I defined requirements, designed workflows, directed AI-assisted implementation 
 Lean Six Sigma Yellow Belt; experience in team leadership, training and operations planning. Target roles: AI implementation, workflow automation, solutions consulting and product operations.
 
 ## Intellectual property
-This public repository contains documentation only. Proprietary source code, internal configurations and customer data remain private. Demonstration figures are synthetic. A public live demo is not yet confirmed.
+This public repository contains documentation and demonstration screenshots only. Proprietary source code, internal configurations and customer data remain private. Demonstration figures are synthetic. A public live demo is not yet confirmed.
