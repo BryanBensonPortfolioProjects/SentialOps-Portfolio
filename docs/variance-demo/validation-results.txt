@@ -1,0 +1,14 @@
+PASS both thresholds exceeded
+PASS dollar threshold exactly met
+PASS percent threshold exactly met
+PASS negative variance uses magnitude
+PASS excluded row never flags
+PASS zero budget remains unknown percent
+PASS missing amount is not zero
+PASS negative input rejected
+PASS below percentage threshold despite dollar exceedance
+PASS below dollar threshold despite percentage exceedance
+PASS zero-budget percentage remains null
+PASS invalid threshold
+PASS summary totals and flags (excluded subtotal not double-counted)
+Browser end-to-end run: not completed in this workspace because the Chromium executable was unavailable. The optional browser test is provided for a future environment with Playwright Chromium installed. No browser rendering, mobile or CSV download success is claimed.
