@@ -1,6 +1,6 @@
 # VeriResolve | Visual product walkthrough
 
-[Portfolio home](../README.md) · [Executive overview](EXECUTIVE_OVERVIEW.md) · [Case study](CASE_STUDY.md)
+[Employer overview](../README.md) · [Executive overview](EXECUTIVE_OVERVIEW.md) · [Case study](CASE_STUDY.md)
 
 **Follow the product from operational visibility to accountable improvement — in 43 annotated development screenshots, with original output previews and separately labeled illustrative examples placed alongside the relevant steps.** No video player or download is required. Tap any screenshot to open the image at full resolution.
 

@@ -1,68 +1,80 @@
-# Bryan W. Benson | AI-assisted product development & workflow automation
+# Bryan W. Benson
 
-**AI implementation · Workflow automation · Product operations · Data quality · Lean Six Sigma**
+**AI-assisted application development · Workflow automation · AI implementation · Product operations**
 
-I enjoy finding practical business problems and using AI tools to turn them into usable workflows and applications. My strength is defining requirements, directing AI-assisted development, testing business rules, investigating defects and improving the result. I'm seeking remote and hybrid AI implementation, automation, solutions and product operations opportunities.
+I turn business problems into structured workflows and AI-assisted applications. I define requirements, direct AI development tools, evaluate results against acceptance criteria and troubleshoot and iterate against the intended outcome.
 
-My background includes 15+ years of U.S. Army service, including operations leadership and experience in civilian security operations. I bring a structured approach to accountability, training and process improvement.
+Open to **remote and hybrid** opportunities in AI implementation, automation, solutions consulting and business/product operations. Background: 15+ years of U.S. Army service, including operations leadership, and civilian security operations.
 
-## Start here — proof of work
+## Start here — 60-second employer review
 
-| Project or evidence | What I can demonstrate |
+### 1. Developed an enterprise continuous improvement platform with AI
+
+**VeriResolve** is my independent, AI-assisted product development project and pre-pilot candidate. I defined workflows connecting operational data, investigations, corrective actions, Lean Six Sigma, SOPs and management reporting.
+
+[View the executive overview](docs/EXECUTIVE_OVERVIEW.md) · [Explore 43 annotated product screenshots](docs/DEMO_WALKTHROUGH.md)
+
+### 2. Addressed a recurring workplace reporting problem
+
+Developed a financial variance-report automation project to simplify recurring accounting-file review, calculations and exception handling while preserving original figures. The private project has documented requirements, operating instructions and development revisions.
+
+[Read the anonymized case study](docs/FINANCIAL_VARIANCE.md) · [Calculation verification summary](docs/variance-demo/validation-results.txt)
+
+### 3. Applied structured quality assurance to AI-assisted builds
+
+Defined safeguards for financial data integrity, evidence-supported AI output and reliable reporting; directed defect investigation, acceptance criteria and independent retesting. A previous VeriResolve development revision recorded six successful GitHub Actions workflows.
+
+[See how I build and troubleshoot](docs/HOW_I_BUILD.md) · [Review my product decision and verification evidence](docs/CASE_STUDY.md)
+
+## Featured project — VeriResolve
+
+[![VeriResolve Executive Command Center — original synthetic-data application screenshot](docs/screenshots/02_VeriResolve_Executive_Dashboard_HD.png)](docs/DEMO_WALKTHROUGH.md)
+
+*Original application capture, December 22, 2026, from an isolated earlier development build. All demonstration records are synthetic.*
+
+The platform is designed to help teams move from operational evidence to accountable improvement: **data intake → findings → investigation → corrective action → controlled procedures → reporting.**
+
+**[Explore the complete visual product walkthrough](docs/DEMO_WALKTHROUGH.md)**
+
+- [Original Lean Six Sigma outputs, reports and SOP draft](docs/OUTPUT_EXAMPLES.md)
+- [Executive overview](docs/EXECUTIVE_OVERVIEW.md)
+- [Detailed screenshot gallery](docs/screenshots/README.md)
+
+## How I can contribute to a team
+
+| Capability | Practical evidence |
 |---|---|
-| **[How I build with AI](docs/HOW_I_BUILD.md)** | My role, development process, concrete acceptance criteria and documented troubleshooting examples |
-| **[Workplace financial variance automation](docs/FINANCIAL_VARIANCE.md)** | A real work-related automation project: requirements, import/recalculation, exception handling and documented version history, with client details removed |
-| **[Variance review example and test evidence](docs/FINANCIAL_VARIANCE.md#sample-output-calculated-by-the-tested-logic)** | Fictional inputs and calculated review outcomes from a separate AI-assisted portfolio companion; [13 passing calculation checks](docs/variance-demo/validation-results.txt). Source is private. |
-| **[VeriResolve — executive overview](docs/EXECUTIVE_OVERVIEW.md)** | Independent AI-assisted Lean Six Sigma product, my contribution and validation status |
-| **[VeriResolve — visual walkthrough](docs/DEMO_WALKTHROUGH.md)** | 43 original development screenshots, explanatory steps and document previews |
-| [VeriResolve — real demo outputs](docs/OUTPUT_EXAMPLES.md) | Archived software-generated synthetic examples: Pareto, project charter, investigation report and SOP draft |
-| [VeriResolve — worked illustrative case](docs/ILLUSTRATIVE_RUN.md) | Independently calculated fictional example, with charts and casebook; not generated by the application |
+| AI-assisted development | Direct Claude Code, ChatGPT and other AI tools to implement requirements and iterate on solutions |
+| Workflow automation | Structure repetitive tasks into consistent, reviewable steps |
+| Business and data analysis | Translate operating requirements into data validation, exception review and reporting |
+| Troubleshooting and QA | Define edge cases, prioritize defects, review test evidence and document limitations |
+| Continuous improvement | Use Lean Six Sigma to organize problems, root-cause analysis, actions and controls |
 
-> **My role:** I set product requirements and acceptance criteria, direct AI-assisted implementation and review evidence. Claude Code, ChatGPT, Gemini and other AI tools assist with code and tests. This portfolio does not claim that I independently hand-code every component or that VeriResolve is production-ready.
+## Additional evidence
 
-## What I can bring to a team
+- [How I build with AI](docs/HOW_I_BUILD.md) — decisions, development process and real troubleshooting examples.
+- [Workplace automation: documented iterations](docs/FINANCIAL_VARIANCE.md#documented-iterations)
+- [Product acceptance criteria](docs/ARCHITECTURE.md) and [previous CI verification](docs/CASE_STUDY.md#verification-record)
+- [Illustrative Lean Six Sigma casebook](docs/ILLUSTRATIVE_RUN.md) — separately calculated fictional example, not product-generated.
+- [Product showcase](docs/PRODUCT_SHOWCASE.md) · [Conceptual system overview](docs/SYSTEM_OVERVIEW.md)
 
-| Capability | Evidence |
-|---|---|
-| Translate requests into requirements | Define the problem, expected inputs and outputs, business rules and edge cases |
-| Build with AI and iterate | Direct AI-assisted implementations and refine them when initial approaches fail |
-| Automate repetitive operational work | Workplace variance review project and VeriResolve's linked operational workflows |
-| Data quality and reporting | Preserve source figures, reconcile outputs and flag missing evidence rather than inventing explanations |
-| Quality assurance and documentation | [Concrete acceptance criteria](docs/ARCHITECTURE.md), documented version changes and [a product decision case study](docs/CASE_STUDY.md) |
-| Process improvement | Lean Six Sigma Yellow Belt; structured DMAIC, investigation, corrective-action and SOP workflows in VeriResolve |
+[![Original VeriResolve handheld-scanner product concept](docs/media/VeriResolve_Scanner_Concept.jpg)](docs/media/VeriResolve_Scanner_Concept.jpg)
 
-## Project 1 — workplace variance-report automation
-
-I used AI-assisted development to address a recurring reporting workflow in my current work environment. The project documentation describes importing monthly accounting files, retaining the existing workbook format, recalculating figures, identifying eligible lines requiring review and showing suggested comments only where supported.
-
-The original workbook, client information and internal business rules remain private. The new standalone portfolio example uses fictional data and thresholds to demonstrate the generic logic. Its calculation tests ran locally; its browser behavior and the original Windows Excel runtime were not independently revalidated for this portfolio.
-
-[Read the anonymized project case study and inspect the calculation examples](docs/FINANCIAL_VARIANCE.md).
-
-## Project 2 — VeriResolve
-
-[![Original VeriResolve executive dashboard, captured with synthetic demonstration data](docs/screenshots/02_VeriResolve_Executive_Dashboard_HD.png)](docs/DEMO_WALKTHROUGH.md)
-
-An independent AI-assisted continuous improvement and workflow automation platform for logistics, distribution and manufacturing. It is designed to connect operational records to findings, investigations, corrective actions, controlled procedures, financial reporting and follow-up.
-
-**Current status:** pre-pilot development candidate, not production deployed, no real customer use. Archived screen captures from December 22, 2026 represent an isolated earlier build. A previous development revision recorded six successful CI workflows; the current unpushed revision has not completed CI, production deployment or endurance validation. See [the verification record](docs/CASE_STUDY.md#verification-record).
-
-[View original product concept](docs/media/VeriResolve_Scanner_Concept.jpg) — handheld scanner marketing concept with hypothetical inputs, not an actual live site or customer savings.
-
-[![Original handheld scanner concept](docs/media/VeriResolve_Scanner_Concept.jpg)](docs/media/VeriResolve_Scanner_Concept.jpg)
-
-## Further product and verification evidence
-
-- [Screenshot gallery](docs/screenshots/README.md)
-- [Product showcase](docs/PRODUCT_SHOWCASE.md)
-- [System overview](docs/SYSTEM_OVERVIEW.md)
-- [Documented product decision and previous verification](docs/CASE_STUDY.md)
-- [Product acceptance criteria](docs/ARCHITECTURE.md)
+*Product marketing concept only. The displayed financial example is hypothetical, not customer savings or a live website.*
 
 ## Professional development
 
-Lean Six Sigma Yellow Belt, Google AI Essentials and Google Project Management credentials; experience in operations planning, training and process improvement. Continuing to develop technical skills through hands-on AI-assisted projects. The portfolio demonstrates business requirements, workflow logic, data quality and product judgment; it does not claim unverified experience with production AI providers, CRM platforms, email marketing, or traditional software engineering credentials.
+- Google AI Essentials
+- Google Project Management certificate
+- Lean Six Sigma Yellow Belt
+- Operations leadership, training, process improvement and risk management
 
-## Intellectual property and evidence boundaries
+## Evidence and confidentiality
 
-This public portfolio contains documentation, original synthetic application captures, a separately constructed sample-data casebook and summarized test evidence. No application source, companion source or test scripts are included in the current public branch. Original workplace workbooks, client details and internal configurations remain private. No client savings or production readiness are claimed.
+My role is AI-assisted product development and workflow ownership; AI tools generate and assist with implementation and testing. I define requirements, direct the work and review evidence.
+
+**VeriResolve:** pre-pilot candidate; no production deployment or real customer use. The current unpushed development revision has not completed CI or endurance validation. Earlier verification applies only to the revision reviewed.
+
+**Workplace automation:** private project records support the described design and iterations. No independently verified client adoption, cost savings or current Excel runtime success is claimed. The separate fictional variance companion passed 13 local calculation checks; browser testing remains outstanding.
+
+**This public portfolio is documentation and demonstration evidence only.** Current public files contain no application source, scripts, executables or private client workbooks. Proprietary source, internal configurations and client data remain private.

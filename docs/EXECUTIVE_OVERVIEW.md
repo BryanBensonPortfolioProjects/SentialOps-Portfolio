@@ -1,6 +1,6 @@
 # VeriResolve | Executive overview
 
-[Portfolio home](../README.md) · [Screenshot gallery](screenshots/README.md) · [Visual product walkthrough](DEMO_WALKTHROUGH.md)
+[Employer overview](../README.md) · [How I build with AI](HOW_I_BUILD.md) · [Visual product walkthrough](DEMO_WALKTHROUGH.md)
 
 **Product:** VeriResolve — AI-assisted enterprise Lean Six Sigma and operational improvement platform  
 **Product lead:** Bryan W. Benson  

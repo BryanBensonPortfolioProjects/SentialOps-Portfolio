@@ -1,6 +1,6 @@
 # How I build with AI
 
-[Portfolio home](../README.md) · [Workplace automation](FINANCIAL_VARIANCE.md) · [VeriResolve executive overview](EXECUTIVE_OVERVIEW.md)
+[Employer overview](../README.md) · [Workplace automation](FINANCIAL_VARIANCE.md) · [VeriResolve executive overview](EXECUTIVE_OVERVIEW.md)
 
 My role in these projects is product and workflow ownership: defining the problem, deciding what the system needs to accomplish, directing AI coding tools and examining their reported work against clear acceptance criteria. The tools help write implementation code, analyze defects and generate tests. I do not claim to have manually authored all source code.
 

@@ -1,6 +1,6 @@
 # Workplace financial variance automation | anonymized case study
 
-[Portfolio home](../README.md) · [How I build with AI](HOW_I_BUILD.md)
+[Employer overview](../README.md) · [How I build with AI](HOW_I_BUILD.md)
 
 **Project context:** a work-related monthly property budget variance reporting automation project, developed with AI assistance. The underlying private repository has documented requirements, version history, operating instructions and VBA / Windows Excel builder files. No client name, workbook, confidential data, exact internal rule values or source are published here.
 
