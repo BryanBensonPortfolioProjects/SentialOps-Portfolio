@@ -2,9 +2,11 @@
 
 [Portfolio home](../README.md) · [Full-resolution image gallery](screenshots/README.md)
 
-**[View or download the 64-second MP4 walkthrough](media/VeriResolve_Product_Walkthrough.mp4)**
+**[Download the revised 64-second MP4 walkthrough](https://github.com/BryanBensonPortfolioProjects/SentialOps-Portfolio/raw/refs/heads/main/docs/media/VeriResolve_Enterprise_Walkthrough_V2.mp4)**
 
-A silent captioned presentation designed for LinkedIn and employer review, using original December 22, 2026 demonstration screenshots (captured from an isolated December 19 build). It is not a live screen recording or customer deployment.
+[Open the file on GitHub](media/VeriResolve_Enterprise_Walkthrough_V2.mp4) · Full HD H.264, 30 fps, AAC track, MP4 with fast start. If the GitHub viewer does not play it in-browser, download and open the MP4 in your device's video player.
+
+A revised, captioned presentation with a silent audio track (larger genuine screenshot views, cropped for readability) designed for LinkedIn and employer review, using original December 22, 2026 demonstration screenshots (captured from an isolated December 19 build). It is not a live screen recording or customer deployment.
 
 | Time | Topic |
 | --- | --- |
