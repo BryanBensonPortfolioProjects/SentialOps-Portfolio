@@ -4,6 +4,8 @@
 
 **See the outputs, not just the dashboards.** The following examples are original synthetic-data demonstrations from the archived December 19 build (captured December 22, 2026), plus a previously generated four-page synthetic SOP draft dated December 17. They are not customer records, production results, or the current R2d revision.
 
+**[Explore a separate worked illustrative run](ILLUSTRATIVE_RUN.md)** for populated examples of additional methods, including Fishbone, FMEA, value-stream mapping and control charts. Those examples are independently prepared, not VeriResolve-generated outputs.
+
 ## 1. Pareto analysis — working visual tool
 
 The captured chart shows 26 synthetic events across five categories (12, 7, 4, 2, 1). The first two categories account for 19 of 26 events, or 73.1%. The bars show counts and the line shows cumulative percentage. The tool helps prioritize investigation; it cannot prove a root cause on its own.

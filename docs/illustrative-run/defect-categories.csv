@@ -1,0 +1,6 @@
+scenario,defect_category,baseline_count,illustrative_followup_count
+FICTIONAL DEMONSTRATION,Missing final scan,50,10
+FICTIONAL DEMONSTRATION,Wrong label,25,14
+FICTIONAL DEMONSTRATION,Duplicate label,12,7
+FICTIONAL DEMONSTRATION,Damaged label,8,5
+FICTIONAL DEMONSTRATION,Wrong staging lane,5,4

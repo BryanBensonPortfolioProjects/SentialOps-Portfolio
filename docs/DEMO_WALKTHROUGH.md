@@ -8,6 +8,8 @@ These are archived development captures taken December 22, 2026 from an isolated
 
 **[See actual Lean Six Sigma outputs, printable reports and the four-page SOP draft](OUTPUT_EXAMPLES.md).**
 
+[See a separate fictional end-to-end Lean Six Sigma casebook](ILLUSTRATIVE_RUN.md) with calculated example charts and documents; not an actual application run.
+
 **Workflow at a glance:** Command Center → intake → analysis → findings → investigation → corrective action → Lean Six Sigma → SOP and governance → reporting and follow-up.
 
 ## Jump to a section
