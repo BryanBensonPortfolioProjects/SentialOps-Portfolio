@@ -6,6 +6,8 @@
 
 These are archived development captures taken December 22, 2026 from an isolated December 19 build using synthetic data, plus the existing portfolio exhibits. They show genuine interface screens and selected example records, not a continuous live execution trace; empty workspaces are identified. The current R2d work is not represented here. This is a pre-pilot candidate, not a deployed service.
 
+**[See actual Lean Six Sigma outputs, printable reports and the four-page SOP draft](OUTPUT_EXAMPLES.md).**
+
 **Workflow at a glance:** Command Center → intake → analysis → findings → investigation → corrective action → Lean Six Sigma → SOP and governance → reporting and follow-up.
 
 ## Jump to a section
@@ -206,6 +208,8 @@ These are archived development captures taken December 22, 2026 from an isolated
 
 ## Lean Six Sigma and controlled improvement
 
+[See populated Pareto analysis and printable DMAIC charter examples](OUTPUT_EXAMPLES.md#1-pareto-analysis--working-visual-tool).
+
 ### 22. Lean Six Sigma workspace
 
 **What you see:** The overview organizes improvement projects, methods and activity summaries.
@@ -268,6 +272,8 @@ These are archived development captures taken December 22, 2026 from an isolated
 
 ## SOPs, governance and accountability
 
+[See the full synthetic SOP draft and previews](OUTPUT_EXAMPLES.md#6-ai-assisted-sop-draft--full-four-page-pdf).
+
 ### 29. SOP Control
 
 **What you see:** A controlled procedure list and procedure management controls connect the improvement workflow to operating instructions.
@@ -313,6 +319,8 @@ These are archived development captures taken December 22, 2026 from an isolated
 ---
 
 ## Reporting, financial oversight and connected systems
+
+[See the original printable investigation report](OUTPUT_EXAMPLES.md#5-investigation-report--printable-output).
 
 ### 34. Reporting Center
 

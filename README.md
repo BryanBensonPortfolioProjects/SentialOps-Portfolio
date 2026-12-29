@@ -12,6 +12,7 @@ VeriResolve is an independent AI-assisted enterprise continuous improvement plat
 
 | Portfolio evidence | What you will see |
 |---|---|
+| **[Actual LSS tools, documents and reports](docs/OUTPUT_EXAMPLES.md)** | Populated Pareto chart, evidence-linked opportunity, printable project charter and investigation report, original four-page synthetic AI-assisted SOP draft |
 | **[Visual product walkthrough — 43 annotated screenshots](docs/DEMO_WALKTHROUGH.md)** | Step-by-step Command Centers, data intake, investigations, Lean Six Sigma, corrective actions, governance, reporting and AI/IoT screens; no video required |
 | **[Executive overview](docs/EXECUTIVE_OVERVIEW.md)** | Business problem, intended capabilities, my contribution and current validation status |
 | [Screenshot gallery](docs/screenshots/README.md) | Seven HD development screenshots |

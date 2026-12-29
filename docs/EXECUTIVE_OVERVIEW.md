@@ -26,6 +26,7 @@ I defined product requirements and business rules, directed development with Cla
 A previous development revision had six successful GitHub Actions workflows documented in the [case study](CASE_STUDY.md). The project owner reports approximately 12,000 passing local automated SQLite tests on synthetic data as of the December readiness assessment; the current unpushed revision has not completed CI, production deployment, or real-customer testing. Remaining readiness validation and the endurance test are not complete. No customer savings, certifications or live integrations are claimed.
 
 ## Explore the evidence
+- [Actual tool outputs, documents and reports](OUTPUT_EXAMPLES.md)
 - [Original development screenshots](screenshots/README.md)
 - [Conceptual system and workflow overview](SYSTEM_OVERVIEW.md)
 - [Product judgment and acceptance criteria](ARCHITECTURE.md)

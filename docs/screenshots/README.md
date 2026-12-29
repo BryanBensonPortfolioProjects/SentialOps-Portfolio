@@ -1,5 +1,7 @@
 # VeriResolve — Screenshot gallery
 
+[Actual tool outputs, documents and reports](../OUTPUT_EXAMPLES.md) — populated Pareto chart, charter, investigation report and full draft SOP.
+
 [See the full 43-screen annotated walkthrough](../DEMO_WALKTHROUGH.md) for all major workflow areas and next-step explanations.
 
 [Back to portfolio](../../README.md) · [Business case study](../CASE_STUDY.md) · [Product showcase](../PRODUCT_SHOWCASE.md)
