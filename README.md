@@ -13,6 +13,7 @@ I bring 15+ years of U.S. Army service, including operations leadership, and civ
 | **[See the product (2 min)](docs/DEMO_WALKTHROUGH.md)** | 43 annotated application screens showing operational workflows and role-specific experiences. |
 | **[How I build and troubleshoot (1 min)](docs/HOW_I_BUILD.md)** | How I direct AI agents, define requirements, evaluate technical trade-offs and investigate real defects. |
 | **[Review example deliverables](docs/OUTPUT_EXAMPLES.md)** | Original synthetic-data application outputs: Lean Six Sigma analysis, documents, reports and SOP drafts. |
+| **[Explore a data center workflow case (2 min)](docs/DATA_CENTER_WORKFLOW_CASE.md)** | Fictional cross-team handoffs, exception routing, quality gates, project finance and adoption plan; proposed adaptation of existing workflow concepts. |
 
 ## Featured project — VeriResolve
 
@@ -34,6 +35,10 @@ I bring 15+ years of U.S. Army service, including operations leadership, and civ
 These are separate, reported local development checkpoints, not a single release qualification or evidence of customer adoption. The current integrated revision still requires final CI and endurance qualification.
 
 **[Executive overview](docs/EXECUTIVE_OVERVIEW.md)** · **[Full screenshot gallery](docs/screenshots/README.md)** · **[Product case study and prior verification evidence](docs/CASE_STUDY.md)**
+
+## Industry workflow example — data center delivery
+
+[**Review the fictional data center delivery case**](docs/DATA_CENTER_WORKFLOW_CASE.md) to see how I would adapt shared handoffs, evidence-linked exceptions, quality review, finance reporting and corrective actions across land and power, engineering, permitting, procurement, manufacturing and construction. This is a product discovery and workflow design illustration, not a live implementation or customer result.
 
 ## Second project — Financial variance reporting automation
 
